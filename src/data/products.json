@@ -7,9 +7,9 @@
       "products": [
         {
           "id": "mck35-w",
-          "title": "Cotton Knitted Gloves – White",
+          "title": "Cotton Knitted Gloves - White",
           "code": "MCK35-W",
-          "image": "/products/Cotton Knitted Gloves – White.webp",
+          "image": "/products/Cotton Knitted Gloves - White.webp",
           "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
           "specifications": [
             "Gauge: 7",
@@ -23,9 +23,9 @@
         },
         {
           "id": "mck35-b",
-          "title": "Cotton Knitted Gloves – Blue",
+          "title": "Cotton Knitted Gloves - Blue",
           "code": "MCK35-B",
-          "image": "/products/Cotton Knitted Gloves – Blue.webp",
+          "image": "/products/Cotton Knitted Gloves - Blue.webp",
           "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
           "specifications": [
             "Gauge: 7",
@@ -63,9 +63,9 @@
       "products": [
         {
           "id": "mpu11-w",
-          "title": "PU Palm Coated Gloves – White",
+          "title": "PU Palm Coated Gloves - White",
           "code": "MPU11-W",
-          "image": "/products/PU Palm Coated Gloves – White.webp",
+          "image": "/products/PU Palm Coated Gloves - White.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -73,16 +73,16 @@
             "Cuff: Elastic Yarn Knitted",
             "Yarn Colour: White",
             "Border: Overlock",
-            "Weight: 250–300 Grams per Dozen",
+            "Weight: 250-300 Grams per Dozen",
             "Size: 8/9"
           ],
           "codeNote": ""
         },
         {
           "id": "mpu12-b",
-          "title": "PU Palm Coated Gloves – Black",
+          "title": "PU Palm Coated Gloves - Black",
           "code": "MPU12-B",
-          "image": "/products/PU Palm Coated Gloves – Black.webp",
+          "image": "/products/PU Palm Coated Gloves - Black.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -90,16 +90,16 @@
             "Cuff: Elastic Yarn Knitted",
             "Yarn Colour: Black",
             "Border: Overlock",
-            "Weight: 250–300 Grams per Dozen",
+            "Weight: 250-300 Grams per Dozen",
             "Size: 8/9"
           ],
           "codeNote": ""
         },
         {
           "id": "mpu13-g",
-          "title": "PU Palm Coated Gloves – Grey",
+          "title": "PU Palm Coated Gloves - Grey",
           "code": "MPU13-G",
-          "image": "/products/PU Palm Coated Gloves – Grey.webp",
+          "image": "/products/PU Palm Coated Gloves - Grey.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -107,7 +107,7 @@
             "Cuff: Elastic Yarn Knitted",
             "Yarn Colour: Grey",
             "Border: Overlock",
-            "Weight: 250–300 Grams per Dozen",
+            "Weight: 250-300 Grams per Dozen",
             "Size: 8/9",
             "--"
           ],
@@ -147,9 +147,9 @@
       "products": [
         {
           "id": "mpu11-w-printed-near-the-product-verify-code",
-          "title": "N95 Face Mask – 5 Layer",
+          "title": "N95 Face Mask - 5 Layer",
           "code": "MPU11-W",
-          "image": "/products/N95 Face Mask – 5 Layer.webp",
+          "image": "/products/N95 Face Mask - 5 Layer.webp",
           "description": "Made using non-woven. Personal Protective Equipment (PPE) products designed for workplace protection and industrial safety requirements.",
           "specifications": [
             "Type: N95 Mask",
@@ -192,7 +192,7 @@
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 480–600 Grams per Dozen",
+            "Weight: 480-600 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: S / M / L / XL"
           ],
@@ -209,7 +209,7 @@
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 480–600 Grams per Dozen",
+            "Weight: 480-600 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: S / M / L / XL"
           ],
@@ -226,7 +226,7 @@
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 480–600 Grams per Dozen",
+            "Weight: 480-600 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: S / M / L / XL",
             "--"
@@ -251,7 +251,7 @@
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 600–720 Grams per Dozen",
+            "Weight: 600-720 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: 7 / 8 / 9 / 10"
           ],
@@ -268,7 +268,7 @@
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 600–720 Grams per Dozen",
+            "Weight: 600-720 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: 7 / 8 / 9 / 10"
           ],
@@ -276,16 +276,16 @@
         },
         {
           "id": "mnfj33-b",
-          "title": "Nitrile Full Coated Gloves – Jersey",
+          "title": "Nitrile Full Coated Gloves - Jersey",
           "code": "MNFJ33-B",
-          "image": "/products/Nitrile Full Coated Gloves – Jersey.webp",
+          "image": "/products/Nitrile Full Coated Gloves - Jersey.webp",
           "description": "Made using nylon / nitrile. Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
           "specifications": [
             "Gauge: 13",
             "Material: Nylon / Nitrile",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlocked",
-            "Weight: 600–720 Grams per Dozen",
+            "Weight: 600-720 Grams per Dozen",
             "Resistance: Oil / Acid / Alkali",
             "Available Sizes: 7 / 8 / 9 / 10",
             "--"
@@ -310,7 +310,7 @@
             "Material: Polycotton / Latex",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlock",
-            "Weight: 950–1,100 Grams per Dozen",
+            "Weight: 950-1,100 Grams per Dozen",
             "Available Sizes: 8 / 9 / 10 / 11"
           ],
           "codeNote": ""
@@ -326,7 +326,7 @@
             "Material: Polycotton / Latex",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlock",
-            "Weight: 1,150–1,250 Grams per Dozen",
+            "Weight: 1,150-1,250 Grams per Dozen",
             "Available Sizes: 8 / 9 / 10 / 11"
           ],
           "codeNote": ""
@@ -342,7 +342,7 @@
             "Material: Polycotton / Latex",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlock",
-            "Weight: 720–900 Grams per Dozen",
+            "Weight: 720-900 Grams per Dozen",
             "Available Sizes: 8 / 9 / 10 / 11",
             "--"
           ],
@@ -367,7 +367,7 @@
             "Material: Carbon Fiber / Nylon / PU",
             "Cuff: Elastic Yarn Knitted",
             "Border: Overlock",
-            "Weight: 200–300 Grams per Dozen",
+            "Weight: 200-300 Grams per Dozen",
             "Available Sizes: M / L / XL"
           ],
           "codeNote": ""
@@ -437,7 +437,7 @@
           "description": "Made using 100% cotton. Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
           "specifications": [
             "Fabric: 100% Cotton",
-            "Fabric Weight: 210–310 GSM",
+            "Fabric Weight: 210-310 GSM",
             "Colour: Blue",
             "Sizes: Available in Different Sizes",
             "Gender: Unisex"
@@ -452,7 +452,7 @@
           "description": "Made using 100% cotton. Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
           "specifications": [
             "Fabric: 100% Cotton",
-            "Fabric Weight: 210–310 GSM",
+            "Fabric Weight: 210-310 GSM",
             "Colour: Blue",
             "Sizes: Available in Different Sizes",
             "Gender: Unisex",
@@ -475,12 +475,12 @@
           "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
           "specifications": [
             "Fabric: 100% Cotton",
-            "Fabric Weight: 210–310 GSM",
+            "Fabric Weight: 210-310 GSM",
             "Features: Stud Front Fastening",
             "Pockets: 1 Chest Pocket and 2 Lower Pockets",
             "Available Colours: Blue / Green / White",
             "Available Sizes: S / M / L / XL",
-            "Length: 30–34 Inches",
+            "Length: 30-34 Inches",
             "Gender: Unisex"
           ],
           "codeNote": ""
@@ -493,7 +493,7 @@
           "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
           "specifications": [
             "Fabric: 100% Cotton",
-            "Fabric Weight: 210–310 GSM",
+            "Fabric Weight: 210-310 GSM",
             "Available Colours: Blue / Green / White",
             "Size: 24 × 36 Inches",
             "Gender: Unisex"
@@ -508,7 +508,7 @@
           "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
           "specifications": [
             "Fabric: 100% Cotton",
-            "Fabric Weight: 210–310 GSM",
+            "Fabric Weight: 210-310 GSM",
             "Features: Stud Front Fastening",
             "Pockets: 1 Chest Pocket and 2 Lower Pockets",
             "Available Colours: Blue / Orange / White",
@@ -533,7 +533,7 @@
           "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
           "specifications": [
             "Fabric: 98% Polyester, 2% Conductive Yarn",
-            "Fabric Weight: 100–120 GSM",
+            "Fabric Weight: 100-120 GSM",
             "Features: Stud Front Fastening",
             "Pockets: 1 Chest Pocket and 2 Lower Pockets",
             "Available Colours: Blue / White",
@@ -550,7 +550,7 @@
           "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
           "specifications": [
             "Fabric: 98% Polyester, 2% Conductive Yarn",
-            "Fabric Weight: 100–120 GSM",
+            "Fabric Weight: 100-120 GSM",
             "Features: Stud Front Fastening",
             "Pockets: 1 Chest Pocket and 2 Lower Pockets",
             "Available Colours: Blue / White",
@@ -567,7 +567,7 @@
           "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
           "specifications": [
             "Fabric: 98% Polyester, 2% Conductive Yarn",
-            "Fabric Weight: 100–120 GSM",
+            "Fabric Weight: 100-120 GSM",
             "Features: Zip Front",
             "Pockets: 1 Front Pocket and 2 Leg Pockets",
             "Back: Elasticated Back",
