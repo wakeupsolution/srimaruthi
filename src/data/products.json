@@ -1,0 +1,647 @@
+{
+  "categories": [
+    {
+      "id": "knitted-gloves",
+      "name": "Knitted Gloves",
+      "description": "Industrial safety products designed for workplace protection and everyday industrial applications.",
+      "products": [
+        {
+          "id": "mck35-w",
+          "title": "Cotton Knitted Gloves – White",
+          "code": "MCK35-W",
+          "image": "/products/Cotton Knitted Gloves – White.webp",
+          "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
+          "specifications": [
+            "Gauge: 7",
+            "Material: 100% Cotton",
+            "Cuff: Elastic Knitted Yarn",
+            "Comfortable and Flexible",
+            "Available in Different Weights and Sizes",
+            "Suitable for Wide Range of Applications"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mck35-b",
+          "title": "Cotton Knitted Gloves – Blue",
+          "code": "MCK35-B",
+          "image": "/products/Cotton Knitted Gloves – Blue.webp",
+          "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
+          "specifications": [
+            "Gauge: 7",
+            "Material: 100% Cotton",
+            "Cuff: Elastic Knitted Yarn",
+            "Comfortable and Flexible",
+            "Available in Different Weights and Sizes",
+            "Suitable for Wide Range of Applications"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mnk30-w",
+          "title": "Nylon Knitted Gloves",
+          "code": "MNK30-W",
+          "image": "/products/Nylon Knitted Gloves.webp",
+          "description": "Made using 100% nylon. Industrial safety products designed for workplace protection and everyday industrial applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: 100% Nylon",
+            "Cuff: Elastic Knitted Yarn",
+            "Comfortable and Flexible",
+            "Available in Different Weights and Sizes",
+            "Suitable for Wide Range of Applications",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "pu-coated",
+      "name": "PU Coated",
+      "description": "PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
+      "products": [
+        {
+          "id": "mpu11-w",
+          "title": "PU Palm Coated Gloves – White",
+          "code": "MPU11-W",
+          "image": "/products/PU Palm Coated Gloves – White.webp",
+          "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Polyester / Nylon / PU",
+            "Cuff: Elastic Yarn Knitted",
+            "Yarn Colour: White",
+            "Border: Overlock",
+            "Weight: 250–300 Grams per Dozen",
+            "Size: 8/9"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mpu12-b",
+          "title": "PU Palm Coated Gloves – Black",
+          "code": "MPU12-B",
+          "image": "/products/PU Palm Coated Gloves – Black.webp",
+          "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Polyester / Nylon / PU",
+            "Cuff: Elastic Yarn Knitted",
+            "Yarn Colour: Black",
+            "Border: Overlock",
+            "Weight: 250–300 Grams per Dozen",
+            "Size: 8/9"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mpu13-g",
+          "title": "PU Palm Coated Gloves – Grey",
+          "code": "MPU13-G",
+          "image": "/products/PU Palm Coated Gloves – Grey.webp",
+          "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Polyester / Nylon / PU",
+            "Cuff: Elastic Yarn Knitted",
+            "Yarn Colour: Grey",
+            "Border: Overlock",
+            "Weight: 250–300 Grams per Dozen",
+            "Size: 8/9",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "reusable-double-layer-mask",
+      "name": "Reusable Double Layer Mask",
+      "description": "Reusable double-layer face masks made with cotton fabric and knitted elastic yarn for comfortable everyday face coverage.",
+      "products": [
+        {
+          "id": "mpu11-w-printed-in-original-catalogue-verify-code",
+          "title": "Reusable Double Layer Mask",
+          "code": "MPU11-W",
+          "image": "/products/Reusable Double Layer Mask.webp",
+          "description": "Made using 160 gsm cotton cloth. Reusable double-layer face masks made with cotton fabric and knitted elastic yarn for comfortable everyday face coverage.",
+          "specifications": [
+            "Type: Double Layer Mask",
+            "Weight: 160 GSM",
+            "Material: 160 GSM Cotton Cloth",
+            "Elastic Yarn: Knitted",
+            "Yarn Colour: Multi",
+            "Border: Overlock",
+            "Size: 6/7",
+            "--"
+          ],
+          "codeNote": "The product code is marked for verification in the supplied catalogue."
+        }
+      ]
+    },
+    {
+      "id": "n95-mask-and-all-ppe",
+      "name": "N95 Mask And All PPE",
+      "description": "Personal Protective Equipment (PPE) products designed for workplace protection and industrial safety requirements.",
+      "products": [
+        {
+          "id": "mpu11-w-printed-near-the-product-verify-code",
+          "title": "N95 Face Mask – 5 Layer",
+          "code": "MPU11-W",
+          "image": "/products/N95 Face Mask – 5 Layer.webp",
+          "description": "Made using non-woven. Personal Protective Equipment (PPE) products designed for workplace protection and industrial safety requirements.",
+          "specifications": [
+            "Type: N95 Mask",
+            "Layers: 5 Layers",
+            "Quality: High-Quality Mask",
+            "Material: Non-Woven"
+          ],
+          "codeNote": "The product code is marked for verification in the supplied catalogue."
+        },
+        {
+          "id": "3-ply-face-mask",
+          "title": "3-Ply Face Mask",
+          "code": "",
+          "image": "/products/3-Ply Face Mask.webp",
+          "description": "Made using meltblown / non-woven. Personal Protective Equipment (PPE) products designed for workplace protection and industrial safety requirements.",
+          "specifications": [
+            "Type: 3-Ply Face Mask",
+            "Quality: High Degree Quality",
+            "Material: Meltblown / Non-Woven",
+            "Additional Materials Mentioned: Polyester / Nylon / PU",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "nitrile-palm-coated",
+      "name": "Nitrile Palm Coated",
+      "description": "Nitrile palm-coated gloves manufactured using nylon and nitrile materials, designed for industrial handling applications requiring resistance to oil, acid and alkali.",
+      "products": [
+        {
+          "id": "mnp21-wg",
+          "title": "Nitrile Palm Coated Gloves",
+          "code": "MNP21-WG",
+          "image": "/products/Nitrile Palm Coated Gloves21.webp",
+          "description": "Made using nylon / nitrile. Nitrile palm-coated gloves manufactured using nylon and nitrile materials, designed for industrial handling applications requiring resistance to oil, acid and alkali.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 480–600 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: S / M / L / XL"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mnp23-gb",
+          "title": "Nitrile Palm Coated Gloves",
+          "code": "MNP23-GB",
+          "image": "/products/Nitrile Palm Coated Gloves23.webp",
+          "description": "Made using nylon / nitrile. Nitrile palm-coated gloves manufactured using nylon and nitrile materials, designed for industrial handling applications requiring resistance to oil, acid and alkali.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 480–600 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: S / M / L / XL"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mnp22-bb",
+          "title": "Nitrile Palm Coated Gloves",
+          "code": "MNP22-BB",
+          "image": "/products/Nitrile Palm Coated Gloves22.webp",
+          "description": "Made using nylon / nitrile. Nitrile palm-coated gloves manufactured using nylon and nitrile materials, designed for industrial handling applications requiring resistance to oil, acid and alkali.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 480–600 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: S / M / L / XL",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "nitrile-full-coated",
+      "name": "Nitrile Full Coated",
+      "description": "Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
+      "products": [
+        {
+          "id": "mnf31-wg",
+          "title": "Nitrile Full Coated Gloves",
+          "code": "MNF31-WG",
+          "image": "/products/Nitrile Full Coated Gloves31.webp",
+          "description": "Made using nylon / nitrile. Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 600–720 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: 7 / 8 / 9 / 10"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mnf32-b",
+          "title": "Nitrile Full Coated Gloves",
+          "code": "MNF32-B",
+          "image": "/products/Nitrile Full Coated Gloves32.webp",
+          "description": "Made using nylon / nitrile. Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 600–720 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: 7 / 8 / 9 / 10"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mnfj33-b",
+          "title": "Nitrile Full Coated Gloves – Jersey",
+          "code": "MNFJ33-B",
+          "image": "/products/Nitrile Full Coated Gloves – Jersey.webp",
+          "description": "Made using nylon / nitrile. Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
+          "specifications": [
+            "Gauge: 13",
+            "Material: Nylon / Nitrile",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlocked",
+            "Weight: 600–720 Grams per Dozen",
+            "Resistance: Oil / Acid / Alkali",
+            "Available Sizes: 7 / 8 / 9 / 10",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "latex-coated",
+      "name": "Latex Coated",
+      "description": "Latex-coated safety gloves manufactured using polycotton and latex materials for industrial hand protection.",
+      "products": [
+        {
+          "id": "mlpn51-bb",
+          "title": "Latex Coated Gloves",
+          "code": "MLPN51-BB",
+          "image": "/products/Latex Coated Gloves 51.webp",
+          "description": "Made using polycotton / latex. Latex-coated safety gloves manufactured using polycotton and latex materials for industrial hand protection.",
+          "specifications": [
+            "Gauge: 10 Gauge, 2 Threads",
+            "Material: Polycotton / Latex",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlock",
+            "Weight: 950–1,100 Grams per Dozen",
+            "Available Sizes: 8 / 9 / 10 / 11"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mlph52-bb",
+          "title": "Latex Coated Gloves",
+          "code": "MLPH52-BB",
+          "image": "/products/Latex Coated Gloves 52.webp",
+          "description": "Made using polycotton / latex. Latex-coated safety gloves manufactured using polycotton and latex materials for industrial hand protection.",
+          "specifications": [
+            "Gauge: 10 Gauge, 5 Threads",
+            "Material: Polycotton / Latex",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlock",
+            "Weight: 1,150–1,250 Grams per Dozen",
+            "Available Sizes: 8 / 9 / 10 / 11"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "mlpl53-bb",
+          "title": "Latex Coated Gloves",
+          "code": "MLPL53-BB",
+          "image": "/products/Latex Coated Gloves 53.webp",
+          "description": "Made using polycotton / latex. Latex-coated safety gloves manufactured using polycotton and latex materials for industrial hand protection.",
+          "specifications": [
+            "Gauge: 10 Gauge, 2 Threads",
+            "Material: Polycotton / Latex",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlock",
+            "Weight: 720–900 Grams per Dozen",
+            "Available Sizes: 8 / 9 / 10 / 11",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "esd-gloves",
+      "name": "ESD Gloves",
+      "description": "Electrostatic Discharge (ESD) gloves designed for applications requiring anti-static hand protection.",
+      "products": [
+        {
+          "id": "medfc41-g",
+          "title": "ESD Palm Coated Gloves",
+          "code": "MEDFC41-G",
+          "image": "/products/ESD Palm Coated Gloves.webp",
+          "description": "Made using carbon fiber / nylon / pu. Electrostatic Discharge (ESD) gloves designed for applications requiring anti-static hand protection.",
+          "specifications": [
+            "Gauge: 13",
+            "Type: Anti-Static Gloves",
+            "Material: Carbon Fiber / Nylon / PU",
+            "Cuff: Elastic Yarn Knitted",
+            "Border: Overlock",
+            "Weight: 200–300 Grams per Dozen",
+            "Available Sizes: M / L / XL"
+          ],
+          "codeNote": ""
+        },
+      
+        {
+          "id": "medp43-w",
+          "title": "Plain ESD Gloves",
+          "code": "MEDP43-W",
+          "image": "/products/Plain ESD Gloves.webp",
+          "description": "Made using esd fabric / pvc. Electrostatic Discharge (ESD) gloves designed for applications requiring anti-static hand protection.",
+          "specifications": [
+            "Material: ESD Fabric / PVC",
+            "Yarn Colour: Stripe",
+            "Cuff: Close Wrist",
+            "Weight: 240 Grams per Dozen",
+            "Available Sizes: 8 / 10"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "medd44-w",
+          "title": "ESD PVC Dotted Gloves",
+          "code": "MEDD44-W",
+          "image": "/products/ESD PVC Dotted Gloves.webp",
+          "description": "Made using esd fabric / pvc. Electrostatic Discharge (ESD) gloves designed for applications requiring anti-static hand protection.",
+          "specifications": [
+            "Material: ESD Fabric / PVC",
+            "Yarn Colour: Stripe",
+            "Dots Colour: White",
+            "Cuff: Open Wrist",
+            "Weight: 240 Grams per Dozen",
+            "Available Sizes: 8 / 10",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "arm-sleeves",
+      "name": "Arm Sleeves",
+      "description": "Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
+      "products": [
+        {
+          "id": "knitted-sleeves",
+          "title": "Knitted Sleeves",
+          "code": "",
+          "image": "/products/Knitted Sleeves.webp",
+          "description": "Made using 100% cotton. Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
+          "specifications": [
+            "Gauge: 7",
+            "Material: 100% Cotton",
+            "Cuff: Elastic Knitted Yarn",
+            "Comfortable and Flexible",
+            "Available in Different Weights, Sizes and Colours",
+            "Wide Range of Applications"
+          ],
+          "codeNote": ""
+        },
+        
+        {
+          "id": "cotton-cloth-sleeve",
+          "title": "Cotton Cloth Sleeve",
+          "code": "",
+          "image": "/products/Cotton Cloth Sleeve.webp",
+          "description": "Made using 100% cotton. Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
+          "specifications": [
+            "Fabric: 100% Cotton",
+            "Fabric Weight: 210–310 GSM",
+            "Colour: Blue",
+            "Sizes: Available in Different Sizes",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "jeans-cloth-sleeve",
+          "title": "Jeans Cloth Sleeve",
+          "code": "",
+          "image": "/products/Jeans Cloth Sleeve.webp",
+          "description": "Made using 100% cotton. Protective arm sleeves manufactured using cotton and knitted fabrics, available in different styles, sizes and colours.",
+          "specifications": [
+            "Fabric: 100% Cotton",
+            "Fabric Weight: 210–310 GSM",
+            "Colour: Blue",
+            "Sizes: Available in Different Sizes",
+            "Gender: Unisex",
+            "--"
+          ],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "coverall",
+      "name": "Coverall",
+      "description": "Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
+      "products": [
+        {
+          "id": "cotton-lab-coat",
+          "title": "Cotton Lab Coat",
+          "code": "",
+          "image": "/products/Cotton Lab Coat.webp",
+          "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
+          "specifications": [
+            "Fabric: 100% Cotton",
+            "Fabric Weight: 210–310 GSM",
+            "Features: Stud Front Fastening",
+            "Pockets: 1 Chest Pocket and 2 Lower Pockets",
+            "Available Colours: Blue / Green / White",
+            "Available Sizes: S / M / L / XL",
+            "Length: 30–34 Inches",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "cotton-apron",
+          "title": "Cotton Apron",
+          "code": "",
+          "image": "/products/Cotton Apron.webp",
+          "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
+          "specifications": [
+            "Fabric: 100% Cotton",
+            "Fabric Weight: 210–310 GSM",
+            "Available Colours: Blue / Green / White",
+            "Size: 24 × 36 Inches",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "cotton-dangree",
+          "title": "Cotton Dangree",
+          "code": "",
+          "image": "/products/Cotton Dangree.webp",
+          "description": "Made using 100% cotton. Protective workwear designed for industrial and workplace environments, including coveralls, lab coats and protective aprons.",
+          "specifications": [
+            "Fabric: 100% Cotton",
+            "Fabric Weight: 210–310 GSM",
+            "Features: Stud Front Fastening",
+            "Pockets: 1 Chest Pocket and 2 Lower Pockets",
+            "Available Colours: Blue / Orange / White",
+            "Available Sizes: S / M / L / XL",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        }
+    
+      ]
+    },
+    {
+      "id": "esd-clothes",
+      "name": "ESD Clothes",
+      "description": "Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
+      "products": [
+        {
+          "id": "esd-coat",
+          "title": "ESD Coat",
+          "code": "",
+          "image": "/products/ESD Coat.webp",
+          "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
+          "specifications": [
+            "Fabric: 98% Polyester, 2% Conductive Yarn",
+            "Fabric Weight: 100–120 GSM",
+            "Features: Stud Front Fastening",
+            "Pockets: 1 Chest Pocket and 2 Lower Pockets",
+            "Available Colours: Blue / White",
+            "Available Sizes: S / M / L / XL",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "esd-coat-with-pant",
+          "title": "ESD Coat with Pant",
+          "code": "",
+          "image": "/products/ESD Coat with Pant.webp",
+          "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
+          "specifications": [
+            "Fabric: 98% Polyester, 2% Conductive Yarn",
+            "Fabric Weight: 100–120 GSM",
+            "Features: Stud Front Fastening",
+            "Pockets: 1 Chest Pocket and 2 Lower Pockets",
+            "Available Colours: Blue / White",
+            "Available Sizes: S / M / L / XL",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "esd-dangri",
+          "title": "ESD Dangri",
+          "code": "",
+          "image": "/products/ESD Dangri.webp",
+          "description": "Made using 98% polyester, 2% conductive yarn. Electrostatic Discharge (ESD) protective clothing manufactured using polyester and conductive yarn for static-control environments.",
+          "specifications": [
+            "Fabric: 98% Polyester, 2% Conductive Yarn",
+            "Fabric Weight: 100–120 GSM",
+            "Features: Zip Front",
+            "Pockets: 1 Front Pocket and 2 Leg Pockets",
+            "Back: Elasticated Back",
+            "Available Colours: Blue / White",
+            "Available Sizes: S / M / L / XL",
+            "Gender: Unisex"
+          ],
+          "codeNote": ""
+        }
+       
+      ]
+    },
+    {
+      "id": "eye-wears",
+      "name": "Eye Wears",
+      "description": "Protective safety eyewear designed with UV protection, clear lenses and comfortable frames for workplace eye protection.",
+      "products": [
+        {
+          "id": "eye-touch",
+          "title": "Eye Touch",
+          "code": "",
+          "image": "/products/Eye Touch.webp",
+          "description": "Protective safety eyewear designed with UV protection, clear lenses and comfortable frames for workplace eye protection.",
+          "specifications": [
+            "UV Protection",
+            "Clear Non-Coated Lens",
+            "Clear Temples",
+            "Rimless Design",
+            "Relaxed Bridge",
+            "Flexible Temples",
+            "Standard: ANSI Z87.1-2015",
+            "Size: One Size Fits All"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "a-safe",
+          "title": "A-Safe",
+          "code": "",
+          "image": "/products/A-Safe.webp",
+          "description": "Protective safety eyewear designed with UV protection, clear lenses and comfortable frames for workplace eye protection.",
+          "specifications": [
+            "Anti-Scratch",
+            "UV Protection",
+            "Clear Non-Coated Lens",
+            "Clear Temples",
+            "Rimless Design",
+            "Relaxed Bridge",
+            "Flexible Temples",
+            "Standard: ANSI Z87.1-2015",
+            "Size: One Size Fits All"
+          ],
+          "codeNote": ""
+        },
+        {
+          "id": "a2-safe",
+          "title": "A2-Safe",
+          "code": "",
+          "image": "/products/A2-Safe.webp",
+          "description": "Protective safety eyewear designed with UV protection, clear lenses and comfortable frames for workplace eye protection.",
+          "specifications": [
+            "Anti-Scratch and Anti-Fog",
+            "UV Protection",
+            "Clear Non-Coated Lens",
+            "Clear Temples",
+            "Rimless Design",
+            "Relaxed Bridge",
+            "Flexible Temples",
+            "Standard: ANSI Z87.1-2015",
+            "Size: One Size Fits All"
+          ],
+          "codeNote": ""
+        }
+      ]
+    }
+  ]
+}

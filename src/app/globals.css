@@ -1,26 +1,524 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 @import "tailwindcss";
 
+/* =====================================
+   GLOBAL BRAND COLORS
+===================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary: #8B1E2D;
+  --primary-dark: #651321;
+  --primary-light: #A83243;
+
+  --secondary: #D6A62E;
+  --secondary-dark: #B88919;
+  --secondary-light: #F1D27B;
+
+  --background: #FFFFFF;
+  --background-light: #F8F7F5;
+  --background-dark: #F0EEEB;
+
+  --foreground: #252525;
+  --text-muted: #777777;
+  --border: #E8E3DE;
+
+  --font-heading-family: "Manrope", sans-serif;
+  --font-body-family: "DM Sans", sans-serif;
 }
+
+
+
+/* Global Responsive Fix */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+section {
+  width: 100%;
+  max-width: 100%;
+}
+
+.container-custom {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container-custom {
+    padding-inline: 18px;
+  }
+
+  .section-padding {
+    padding: 50px 0;
+  }
+
+  h1 {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+}
+
+/* =====================================
+   TAILWIND THEME
+===================================== */
 
 @theme inline {
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-dark: var(--secondary-dark);
+  --color-secondary-light: var(--secondary-light);
+
   --color-background: var(--background);
+  --color-background-light: var(--background-light);
+  --color-background-dark: var(--background-dark);
+
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  --font-heading: var(--font-heading-family);
+  --font-body: var(--font-body-family);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* =====================================
+   GLOBAL RESET
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body-family);
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
 }
+
+/* =====================================
+   TYPOGRAPHY
+===================================== */
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading-family);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    color: var(--foreground);
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+  }
+
+  h3 {
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+  }
+
+  p {
+    color: var(--text-muted);
+  }
+}
+
+/* =====================================
+   LINKS
+===================================== */
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 28px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-weight: 700;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 28px;
+  background: var(--secondary);
+  color: #252525;
+  font-weight: 700;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--secondary-dark);
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   SECTION STYLES
+===================================== */
+
+.section-padding {
+  padding: 90px 0;
+}
+
+.section-label {
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: var(--foreground);
+  font-family: var(--font-heading-family);
+  font-weight: 800;
+}
+
+/* =====================================
+   PRODUCT CARDS
+===================================== */
+
+.product-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  border-color: var(--secondary);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================
+   CONTAINER
+===================================== */
+
+.container-custom {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* =====================================
+   SELECTION
+===================================== */
+
+::selection {
+  background: var(--primary);
+  color: #FFFFFF;
+}
+
+/* =====================================
+   SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .container-custom {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+/* =========================================
+   CLIENTS INFINITE CAROUSEL
+========================================= */
+
+.clients-marquee {
+  animation: clientsScroll 45s linear infinite;
+  will-change: transform;
+}
+
+/* Pause animation on hover */
+.clients-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Infinite scrolling animation */
+@keyframes clientsScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile animation */
+@media (max-width: 640px) {
+  .clients-marquee {
+    animation-duration: 35s;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .clients-marquee {
+    animation: none;
+  }
+}
+
+
+/* =====================================
+   WHY CHOOSE US - TIMELINE ANIMATION
+===================================== */
+
+.timeline-progress {
+  height: 100%;
+  animation: timelineGrow 3s ease-in-out infinite alternate;
+}
+
+@keyframes timelineGrow {
+  from {
+    transform: scaleY(0.05);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.timeline-item {
+  animation: timelineFadeUp 0.8s ease both;
+}
+
+@keyframes timelineFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-progress,
+  .timeline-item {
+    animation: none;
+  }
+}
+
+
+/* =====================================
+   GALLERY INFINITE SLIDER
+===================================== */
+
+.gallery-marquee {
+  animation: galleryScroll 45s linear infinite;
+  will-change: transform;
+}
+
+.gallery-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes galleryScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .gallery-marquee {
+    animation-duration: 35s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-marquee {
+    animation: none;
+  }
+}
+
+/* Hero Background Zoom */
+@keyframes heroZoom {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.animate-heroZoom {
+  animation: heroZoom 1.2s ease-out both;
+}
+
+/* Hero Content Animation */
+@keyframes heroContent {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-heroContent {
+  animation: heroContent 0.8s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-heroZoom,
+  .animate-heroContent {
+    animation: none;
+  }
+}
+
+
+/* Floating Contact Animations */
+
+.floating-call,
+.floating-whatsapp {
+  animation: floatingBounce 3s ease-in-out infinite;
+}
+
+.floating-whatsapp {
+  animation-delay: 0.5s;
+}
+
+@keyframes floatingBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Tooltip */
+
+.floating-tooltip {
+  position: absolute;
+  right: 70px;
+  white-space: nowrap;
+  padding: 8px 15px;
+  border-radius: 6px;
+  background: #1B1C1E;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(10px);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(214, 166, 46, 0.4);
+}
+
+.group:hover .floating-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .floating-tooltip {
+    display: none;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-call,
+  .floating-whatsapp,
+  .floating-call span,
+  .floating-whatsapp span {
+    animation: none !important;
+  }
+} 
