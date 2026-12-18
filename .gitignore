@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+public/Pictures/balaji image.zip
 
 # debug
 npm-debug.log*

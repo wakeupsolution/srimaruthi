@@ -1,6 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
-
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -83,7 +83,7 @@ export default function Footer() {
               <div className="bg-white px-4 py-2.5 rounded-xs shadow-sm transition-transform duration-300 group-hover:-translate-y-0.5">
                 {!logoError ? (
                   <img
-                    src="/logo.png"
+                    src="/Logo.png"
                     alt="Sri Maruthi Traders & Manufacturers"
                     onError={() => setLogoError(true)}
                     className="w-[175px] sm:w-[190px] h-auto object-contain block"
@@ -288,29 +288,37 @@ export default function Footer() {
           BOTTOM COPYRIGHT BAR
       ===================================== */}
       <div className="relative border-t border-white/15 bg-[#070B11]">
-        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 py-4 flex items-center justify-between gap-4">
-          <p
-            style={whiteText}
-            className="text-[11px] uppercase tracking-[1.4px]"
-          >
-            Copyright &copy; {year}{" "}
-            <span style={goldText} className="font-bold">
-              Sri Maruthi Traders
-            </span>
-            . All Rights Reserved.
-          </p>
+  <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-12">
 
-          <button
-            type="button"
-            onClick={scrollToTop}
-            aria-label="Scroll back to top"
-            style={whiteText}
-            className="w-9 h-9 rounded-full bg-primary hover:opacity-90 flex items-center justify-center shadow-md transition-all duration-300 hover:-translate-y-0.5 cursor-pointer shrink-0"
-          >
-            <ArrowUp size={16} />
-          </button>
-        </div>
-      </div>
+    {/* Left: Website Copyright */}
+    <p
+      style={whiteText}
+      className="text-[10px] uppercase tracking-[1px] sm:text-[11px] sm:tracking-[1.4px]"
+    >
+      Copyright &copy; {year}{" "}
+      <span style={goldText} className="font-bold">
+        Sri Maruthi Traders & Manufacturers
+      </span>
+      . All Rights Reserved.
+    </p>
+
+    {/* Right: Designed By + Logo */}
+    <div className="flex shrink-0 items-center gap-2">
+      <span className="text-[10px] text-white/60 sm:text-xs">
+        Designed by
+      </span>
+ 
+      <Image
+        src="/wakeup.png"
+        alt="WakeUp Solution"
+        width={110}
+        height={35}
+        className="h-7 w-auto object-contain"
+      />
+    </div>
+
+  </div>
+</div>
     </footer>
   );
 }

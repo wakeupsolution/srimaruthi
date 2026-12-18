@@ -146,7 +146,7 @@ export default function Header() {
       ===================================== */}
 
       <div
-        className={`relative overflow-hidden bg-primary text-white transition-[max-height,opacity] duration-300 ease-in-out ${
+        className={`relative hidden overflow-hidden bg-primary text-white transition-[max-height,opacity] duration-300 ease-in-out md:block ${
           isScrolled
             ? "max-h-0 opacity-0 pointer-events-none"
             : "max-h-28 opacity-100"

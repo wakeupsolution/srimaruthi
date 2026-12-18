@@ -9,7 +9,7 @@
           "id": "mck35-w",
           "title": "Cotton Knitted Gloves - White",
           "code": "MCK35-W",
-          "image": "/products/Cotton Knitted Gloves - White.webp",
+          "image": "/products/Cotton%20Knitted%20Gloves%20%E2%80%93%20White.webp",
           "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
           "specifications": [
             "Gauge: 7",
@@ -25,7 +25,7 @@
           "id": "mck35-b",
           "title": "Cotton Knitted Gloves - Blue",
           "code": "MCK35-B",
-          "image": "/products/Cotton Knitted Gloves - Blue.webp",
+          "image": "/products/Cotton%20Knitted%20Gloves%20%E2%80%93%20Blue.webp",
           "description": "Made using 100% cotton. Industrial safety products designed for workplace protection and everyday industrial applications.",
           "specifications": [
             "Gauge: 7",
@@ -65,7 +65,7 @@
           "id": "mpu11-w",
           "title": "PU Palm Coated Gloves - White",
           "code": "MPU11-W",
-          "image": "/products/PU Palm Coated Gloves - White.webp",
+          "image": "/products/PU%20Palm%20Coated%20Gloves%20%E2%80%93%20White.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -82,7 +82,7 @@
           "id": "mpu12-b",
           "title": "PU Palm Coated Gloves - Black",
           "code": "MPU12-B",
-          "image": "/products/PU Palm Coated Gloves - Black.webp",
+          "image": "/products/PU%20Palm%20Coated%20Gloves%20%E2%80%93%20Black.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -99,7 +99,7 @@
           "id": "mpu13-g",
           "title": "PU Palm Coated Gloves - Grey",
           "code": "MPU13-G",
-          "image": "/products/PU Palm Coated Gloves - Grey.webp",
+          "image": "/products/PU%20Palm%20Coated%20Gloves%20%E2%80%93%20Grey.webp",
           "description": "Made using polyester / nylon / pu. PU palm-coated safety gloves designed to provide comfortable handling, flexibility and grip for various industrial applications.",
           "specifications": [
             "Gauge: 13",
@@ -149,7 +149,7 @@
           "id": "mpu11-w-printed-near-the-product-verify-code",
           "title": "N95 Face Mask - 5 Layer",
           "code": "MPU11-W",
-          "image": "/products/N95 Face Mask - 5 Layer.webp",
+          "image": "/products/N95%20Face%20Mask%20%E2%80%93%205%20Layer.webp",
           "description": "Made using non-woven. Personal Protective Equipment (PPE) products designed for workplace protection and industrial safety requirements.",
           "specifications": [
             "Type: N95 Mask",
@@ -278,7 +278,7 @@
           "id": "mnfj33-b",
           "title": "Nitrile Full Coated Gloves - Jersey",
           "code": "MNFJ33-B",
-          "image": "/products/Nitrile Full Coated Gloves - Jersey.webp",
+          "image": "/products/Nitrile%20Full%20Coated%20Gloves%20%E2%80%93%20Jersey.webp",
           "description": "Made using nylon / nitrile. Nitrile full-coated gloves designed to provide protective coating across the glove surface for industrial handling applications.",
           "specifications": [
             "Gauge: 13",
