@@ -130,7 +130,7 @@ export default function Footer() {
                   style={whiteText}
                   className="font-semibold tabular-nums"
                 >
-                  9:00 AM - 6:00 PM
+                  8:00 AM - 8:00 PM
                 </span>
               </div>
             </div>
@@ -257,7 +257,7 @@ export default function Footer() {
                         style={whiteText}
                         className="hover:underline font-medium"
                       >
-                        +91 93610 07155
+                        +91 91595 67781
                       </a>
                     </div>
                   </li>

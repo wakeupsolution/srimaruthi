@@ -208,7 +208,7 @@ export default function Header() {
                 </span>
 
                 <span className="text-secondary font-bold whitespace-nowrap">
-                  9:00 AM – 6:00 PM
+                  8:00 AM – 8:00 PM
                 </span>
               </div>
 
@@ -364,7 +364,7 @@ export default function Header() {
               {/* Secondary Phone */}
 
               <a
-                href="tel:9361007155"
+                href="tel:9159567781"
                 className="hidden xl:flex items-center gap-3 group"
               >
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#F8F5F2] border border-gray-200/80 group-hover:bg-primary group-hover:border-primary group-hover:scale-105 transition-all duration-300">
@@ -380,7 +380,7 @@ export default function Header() {
                   </p>
 
                   <p className="text-sm font-extrabold text-gray-900 group-hover:text-primary transition-colors">
-                    +91 93610 07155
+                    +91 91595 67781
                   </p>
                 </div>
               </a>
@@ -642,7 +642,7 @@ export default function Header() {
                 <Phone size={15} />
               </span>
 
-              +91 93610 07155
+              +91 91595 67781
             </a>
 
             <a

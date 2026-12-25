@@ -16,16 +16,7 @@ const clients = [
   "/clients/client11.jpg",
   "/clients/client12.jpg",
   "/clients/client13.jpg",
-  "/clients/client14.jpg",
-  "/clients/client15.jpg",
-  "/clients/client16.jpg",
-  "/clients/client17.jpg",
-  "/clients/client18.jpg",
-  "/clients/client19.jpg",
-  "/clients/client20.jpg",
-  "/clients/client21.jpg",
-  "/clients/client22.jpg",
-  "/clients/client23.jpg",
+
 ];
 
 export default function ClientsSection() {

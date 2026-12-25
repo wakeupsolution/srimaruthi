@@ -642,6 +642,194 @@
           "codeNote": ""
         }
       ]
+    },
+    {
+      "id": "power-tools",
+      "name": "Power Tools",
+      "description": "Industrial power tools and equipment.",
+      "products": [
+        {
+          "id": "industrial-power-tools",
+          "title": "Industrial Power Tools",
+          "code": "",
+          "image": "/products/industrial-power-tools.png",
+          "description": "Industrial power tools and accessories for professional applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "electrical-tools",
+      "name": "Electrical Tools & Equipment",
+      "description": "Electrical tools and industrial equipment.",
+      "products": [
+        {
+          "id": "electrical-tools-equipment",
+          "title": "Electrical Tools & Equipment",
+          "code": "",
+          "image": "/products/electrical-tools-equipment.png",
+          "description": "Electrical tools and equipment for industrial applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "hand-tools",
+      "name": "Hand Tools",
+      "description": "Professional hand tools for industrial and maintenance applications.",
+      "products": [
+        {
+          "id": "industrial-hand-tools",
+          "title": "Industrial Hand Tools",
+          "code": "",
+          "image": "/products/industrial-hand-tools.png",
+          "description": "Professional hand tools for industrial maintenance and workshop applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+
+    {
+      "id": "grinding-wheels",
+      "name": "Grinding Wheels",
+      "description": "Industrial grinding wheels and abrasive accessories.",
+      "products": [
+        {
+          "id": "industrial-grinding-wheels",
+          "title": "Industrial Grinding Wheels",
+          "code": "",
+          "image": "/products/industrial-grinding-wheels.png",
+          "description": "Abrasive grinding wheels for industrial grinding applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "cutting-discs",
+      "name": "Cutting Wheels & Discs",
+      "description": "Industrial cutting and abrasive discs.",
+      "products": [
+        {
+          "id": "industrial-cutting-discs",
+          "title": "Industrial Cutting Wheels & Discs",
+          "code": "",
+          "image": "/products/industrial-cutting-discs.png",
+          "description": "Industrial cutting and abrasive discs for workshop applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+  
+  
+    {
+      "id": "industrial-rolls",
+      "name": "Industrial Rolls & Sheets",
+      "description": "Industrial material rolls and protective sheets.",
+      "products": [
+        {
+          "id": "industrial-material-roll",
+          "title": "Industrial Material Roll",
+          "code": "",
+          "image": "/products/industrial-material-roll.png",
+          "description": "Industrial material roll for general workplace applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "nylon-gloves",
+      "name": "Nylon Gloves",
+      "description": "Nylon safety gloves for industrial hand protection.",
+      "products": [
+        {
+          "id": "nylon-gloves",
+          "title": "Nylon Gloves",
+          "code": "",
+          "image": "/products/nylon-gloves.png",
+          "description": "Lightweight and flexible nylon gloves for industrial handling applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "reflective-safety-wear",
+      "name": "Reflective Safety Wear",
+      "description": "High-visibility reflective clothing for workplace safety.",
+      "products": [
+        {
+          "id": "reflective-jacket",
+          "title": "Reflective Safety Jacket",
+          "code": "",
+          "image": "/products/reflective-jacket.png",
+          "description": "High-visibility reflective jacket designed to improve worker visibility in industrial and construction environments.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "leg-protection",
+      "name": "Leg Protection",
+      "description": "Protective equipment designed for leg safety.",
+      "products": [
+        {
+          "id": "leg-guard",
+          "title": "Leg Guard",
+          "code": "",
+          "image": "/products/leg-guard.png",
+          "description": "Protective leg guard designed for workplace and industrial safety applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "leather-safety-gloves",
+      "name": "Leather Safety Gloves",
+      "description": "Leather gloves for industrial hand protection.",
+      "products": [
+        {
+          "id": "leather-chrome-gloves",
+          "title": "Leather Chrome Gloves",
+          "code": "",
+          "image": "/products/leather-chrome-gloves.png",
+          "description": "Leather chrome gloves designed for industrial hand protection and material handling.",
+          "specifications": [],
+          "codeNote": ""
+        },
+        {
+          "id": "multi-colour-leather-gloves",
+          "title": "Multi Colour Leather Gloves",
+          "code": "",
+          "image": "/products/multi-colour-leather-gloves.png",
+          "description": "Multi-colour leather gloves for industrial handling and workplace protection.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
+    },
+    {
+      "id": "rubber-coated-gloves",
+      "name": "Rubber Coated Gloves",
+      "description": "Rubber-coated gloves for industrial grip and hand protection.",
+      "products": [
+        {
+          "id": "half-dipped-rubber-gloves",
+          "title": "Half Dipped Rubber Gloves",
+          "code": "",
+          "image": "/products/half-dipped-rubber-gloves.png",
+          "description": "Half-dipped rubber-coated gloves designed to provide grip and protection for industrial handling applications.",
+          "specifications": [],
+          "codeNote": ""
+        }
+      ]
     }
-  ]
+   ]
 }

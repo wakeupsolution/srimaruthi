@@ -10,10 +10,7 @@ const galleryImages = [
   "/gallery/gallery (5).jpeg",
   "/gallery/gallery (6).jpeg",
   "/gallery/gallery (7).jpeg",
-  "/gallery/gallery (8).jpeg",
-  "/gallery/gallery (9).jpeg",
-  "/gallery/gallery (10).jpeg",
-  "/gallery/gallery (11).jpeg",
+ 
 ];
 
 export default function GallerySection() {

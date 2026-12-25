@@ -9,13 +9,14 @@ import {
 } from "lucide-react";
 
 export default function AboutSection() {
-  const features = [
-    "Quality industrial safety products",
-    "Manufacturing of knitted gloves",
-    "Reliable product standards",
-    "Customer-focused service",
-  ];
+ const features = [
+ 
+  "Quality Knitted Gloves",
+  "Industrial Safety Products",
+  "Packing Materials & Solutions",
+  "Industrial Hand Tools",
 
+];  
   return (
     <section className="relative overflow-hidden bg-white py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
@@ -77,17 +78,13 @@ export default function AboutSection() {
 
             {/* Description */}
             <p className="mt-6 text-base leading-8 text-gray-600">
-              Sri Maruthi Traders & Manufacturers (S.M.T.) is focused on
-              providing industrial safety products and manufacturing
-              quality knitted gloves. We aim to support businesses with
-              dependable products that help promote safer working
-              environments.
+              Sri Maruthi Traders & Manufacturers (S.M.T.) is a trusted manufacturer and supplier of industrial safety products, quality knitted gloves, packing materials, and industrial hand tools. Established in 2014, we have been committed to delivering reliable
+               products that support workplace safety and meet the diverse requirements of different industries.
             </p>
 
             <p className="mt-4 text-base leading-8 text-gray-600">
-              With a commitment to product quality, customer satisfaction
-              and reliable service, we strive to meet the safety
-              requirements of different industries.
+             With our own manufacturing facility and years of industry experience, we focus on maintaining product quality, dependable service, and customer satisfaction. Our goal is to provide businesses with practical, durable,
+              and cost-effective solutions for industrial safety, packaging, and everyday operational needs.
             </p>
 
             {/* Features */}
