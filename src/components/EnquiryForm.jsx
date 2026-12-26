@@ -28,7 +28,8 @@ export default function EnquiryForm({ keyword, area }) {
     "mt-2 h-12 w-full border border-gray-300 bg-white px-4 text-sm text-[#1B1C1E] outline-none transition placeholder:text-gray-400 focus:border-[#8B1E2D] focus:ring-2 focus:ring-[#8B1E2D]/10";
 
   return (
-    <form onSubmit={handleSubmit} className="w-full space-y-5">
+   
+           <form  onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}  className="space-y-6" >
 
       {/* Name */}
       <div>
