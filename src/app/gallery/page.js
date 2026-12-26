@@ -114,7 +114,7 @@ export default function GalleryPage() {
       </p>
 
       {/* Gallery Highlights */}
-      <div className="mt-8 flex flex-wrap items-center gap-3 text-sm text-white/80">
+    <div className="mt-8 grid grid-cols-2 gap-4 text-sm text-white/80 md:grid-cols-3">
 
         {[
           "Our Products",
