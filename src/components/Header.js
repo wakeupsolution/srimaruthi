@@ -670,7 +670,7 @@ export default function Header() {
             </a>
 
             <Link
-              href="/contact-u"
+              href="/contact"
               onClick={() => setMobileMenu(false)}
               className="flex items-center justify-center gap-2 bg-primary text-white py-3.5 px-3 text-xs font-extrabold uppercase tracking-wider"
             >
