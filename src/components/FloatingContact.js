@@ -3,7 +3,7 @@
 import { Phone, MessageCircle } from "lucide-react";
 
 export default function FloatingContact() {
-  const phoneNumber = "9791323127"; // Replace with your number
+  const phoneNumber = "+919791323127"; // Replace with your number
 
   const whatsappMessage = encodeURIComponent(
     "Hello Sri Maruthi Traders, I would like to enquire about your industrial safety products."

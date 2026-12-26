@@ -342,7 +342,7 @@ export default function Footer() {
                     <div className="flex flex-col gap-2 min-w-0 pt-1">
 
                       <a
-                        href="tel:9791323127"
+                        href="tel:+919791323127"
                         style={whiteText}
                         className="hover:underline font-medium"
                       >
@@ -350,7 +350,7 @@ export default function Footer() {
                       </a>
 
                       <a
-                        href="tel:91595 67785"
+                        href="tel:+919159567785"
                         style={whiteText}
                         className="hover:underline font-medium"
                       >

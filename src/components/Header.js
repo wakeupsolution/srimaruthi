@@ -298,7 +298,7 @@ export default function Header() {
 
             <div className="flex md:hidden items-center gap-3">
               <a
-                href="tel:9791323127"
+                href="tel:+919791323127"
                 aria-label="Call Now"
                 className="w-10 h-10 flex items-center justify-center rounded-full bg-primary/10 text-primary active:scale-95 transition-transform"
               >
@@ -340,7 +340,7 @@ export default function Header() {
               {/* Primary Phone */}
 
               <a
-                href="tel:9791323127"
+                href="tel:+919791323127"
                 className="flex items-center gap-3 group"
               >
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#F8F5F2] border border-gray-200/80 group-hover:bg-primary group-hover:border-primary group-hover:scale-105 transition-all duration-300">
@@ -364,7 +364,7 @@ export default function Header() {
               {/* Secondary Phone */}
 
               <a
-                href="tel:9159567785"
+                href="tel:+919159567785"
                 className="hidden xl:flex items-center gap-3 group"
               >
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#F8F5F2] border border-gray-200/80 group-hover:bg-primary group-hover:border-primary group-hover:scale-105 transition-all duration-300">
@@ -624,7 +624,7 @@ export default function Header() {
 
           <div className="grid grid-cols-1 gap-3">
             <a
-              href="tel:9791323127"
+              href="tel:+919791323127"
               className="flex items-center gap-3 bg-white p-3 border border-gray-200/80 text-sm font-bold text-gray-900"
             >
               <span className="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
