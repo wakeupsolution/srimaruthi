@@ -24,8 +24,8 @@ const slides = [
     ),
     description:
       "Your trusted source for quality industrial safety products and reliable workplace protection.",
-    desktopImage: "/banner4.png",
-    mobileImage: "/mobileban4.png",
+    desktopImage: "/banner4.webp",
+    mobileImage: "/mobileban4.webp",
     theme: "light",
   },
   {
@@ -39,8 +39,8 @@ const slides = [
     ),
     description:
       "Your trusted partner for industrial safety products. We manufacture quality knitting gloves and supply reliable safety solutions for every workplace.",
-    desktopImage: "/banner1.png",
-    mobileImage: "/mobileban1.png",
+    desktopImage: "/banner1.webp",
+    mobileImage: "/mobileban1.webp",
     theme: "dark",
   },
   {
@@ -54,8 +54,8 @@ const slides = [
     ),
     description:
       "From industrial knitting gloves to essential workplace safety products, we deliver dependable protection for your workforce.",
-    desktopImage: "/banner2.png",
-    mobileImage: "/mobileban2.png",
+    desktopImage: "/banner2.webp",
+    mobileImage: "/mobileban2.webp",
     theme: "dark",
   },
   {
@@ -69,8 +69,8 @@ const slides = [
     ),
     description:
       "Discover dependable industrial safety solutions designed to support workers, improve workplace protection and meet your business needs.",
-    desktopImage: "/banner3.png",
-    mobileImage: "/mobileban3.png",
+    desktopImage: "/banner3.webp",
+    mobileImage: "/mobileban3.webp",
     theme: "dark",
   },
 ];

@@ -106,7 +106,7 @@ export default function Footer() {
 
                 {!logoError ? (
                   <img
-                    src="/Logo.png"
+                    src="/Logo.webp"
                     alt="Sri Maruthi Traders & Manufacturers"
                     onError={() => setLogoError(true)}
                     className="w-[175px] sm:w-[190px] h-auto object-contain block"

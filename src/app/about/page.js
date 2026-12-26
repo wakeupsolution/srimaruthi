@@ -52,7 +52,7 @@ export default function AboutPage() {
      <section
   className="relative flex min-h-[500px] w-full items-center overflow-hidden bg-[#1B1C1E] bg-cover bg-center bg-no-repeat py-16 sm:py-20"
   style={{
-    backgroundImage: "url('/alterimage.png')",
+    backgroundImage: "url('/alterimage.webp')",
     backgroundPosition: "center",
   }}
 >
@@ -138,7 +138,7 @@ export default function AboutPage() {
             <div className="relative aspect-[5/4] overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 shadow-xl">
 
               <Image
-                src="/aboutimage.jpg"
+                src="/aboutimage.webp"
                 alt="Sri Maruthi Traders and Manufacturers"
                 fill
                 priority

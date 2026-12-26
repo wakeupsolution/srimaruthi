@@ -18,30 +18,30 @@ import {
 ========================================= */
 
 const clientLogos = [
-  "/clients/client1.jpg",
-  "/clients/client2.jpg",
-  "/clients/client3.jpg",
-  "/clients/client4.jpg",
-  "/clients/client5.jpg",
-  "/clients/client6.jpg",
-  "/clients/client7.jpg",
-  "/clients/client8.jpg",
-  "/clients/client9.jpg",
-  "/clients/client10.jpg",
-  "/clients/client11.jpg",
-  "/clients/client12.jpg",
-  "/clients/client13.jpg",
-  "/clients/client14.jpg",
-  "/clients/client15.jpg",
-  "/clients/client16.jpg",
-  "/clients/client17.jpg",
-  "/clients/client18.jpg",
-  "/clients/client19.jpg",
-  "/clients/client20.jpg",
-  "/clients/client21.jpg",
-  "/clients/client22.jpg",
-  "/clients/client23.jpg",
-  "/clients/client24.jpg",
+  "/clients/client1.webp",
+  "/clients/client2.webp",
+  "/clients/client3.webp",
+  "/clients/client4.webp",
+  "/clients/client5.webp",
+  "/clients/client6.webp",
+  "/clients/client7.webp",
+  "/clients/client8.webp",
+  "/clients/client9.webp",
+  "/clients/client10.webp",
+  "/clients/client11.webp",
+  "/clients/client12.webp",
+  "/clients/client13.webp",
+  "/clients/client14.webp",
+  "/clients/client15.webp",
+  "/clients/client16.webp",
+  "/clients/client17.webp",
+  "/clients/client18.webp",
+  "/clients/client19.webp",
+  "/clients/client20.webp",
+  "/clients/client21.webp",
+  "/clients/client22.webp",
+  "/clients/client23.webp",
+  "/clients/client24.webp",
 
 ];
 
@@ -50,16 +50,16 @@ const clientLogos = [
 ========================================= */
 
 const dealerLogos = [
-  "/deal/deal (1).jpg",
-  "/deal/deal (2).jpg",
-  "/deal/deal (3).jpg",
-  "/deal/deal (4).jpg",
-  "/deal/deal (5).jpg",
-  "/deal/deal (6).jpg",
-  "/deal/deal (7).jpg",
-  "/deal/deal (8).jpg",
-  "/deal/deal (9).jpg",
-  "/deal/deal (10).jpg",
+  "/deal/deal (1).webp",
+  "/deal/deal (2).webp",
+  "/deal/deal (3).webp",
+  "/deal/deal (4).webp",
+  "/deal/deal (5).webp",
+  "/deal/deal (6).webp",
+  "/deal/deal (7).webp",
+  "/deal/deal (8).webp",
+  "/deal/deal (9).webp",
+  "/deal/deal (10).webp",
 ];
 
 /* =========================================
@@ -213,7 +213,7 @@ export default function ClientsPage() {
       <section
         className="relative flex min-h-[500px] w-full items-center overflow-hidden bg-[#1B1C1E] bg-cover bg-center bg-no-repeat py-16 sm:py-20"
         style={{
-          backgroundImage: "url('/alterimage.png')",
+          backgroundImage: "url('/alterimage.webp')",
           backgroundPosition: "center",
         }}
       >

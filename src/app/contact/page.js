@@ -206,7 +206,7 @@ Sri Maruthi Traders & Manufacturers
       <section
         className="relative flex min-h-[400px] w-full items-center overflow-hidden bg-[#1B1C1E] bg-cover bg-center bg-no-repeat py-16 sm:py-20"
         style={{
-          backgroundImage: "url('/alterimage.png')",
+          backgroundImage: "url('/alterimage.webp')",
           backgroundPosition: "center",
         }}
       >

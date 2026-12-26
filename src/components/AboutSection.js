@@ -30,7 +30,7 @@ export default function AboutSection() {
 
             <div className="relative z-10 overflow-hidden rounded-2xl bg-gray-100 shadow-xl">
               <Image
-                src="/aboutimage.jpg"
+                src="/aboutimage.webp"
                 alt="Sri Maruthi Traders and Manufacturers"
                 width={700}
                 height={650}

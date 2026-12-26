@@ -281,7 +281,7 @@ export default function Header() {
               className="relative z-10 group flex items-center justify-center py-2 px-3"
             >
               <Image
-                src="/Logo.png"
+                src="/Logo.webp"
                 alt="Sri Maruthi Traders & Manufacturers"
                 width={500}
                 height={180}

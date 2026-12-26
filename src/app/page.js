@@ -4,6 +4,7 @@ import ProductsSection from "@/components/ProductsSection";
 import ClientsSection from "@/components/ClientsSection";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import GallerySection from "@/components/GallerySection";
+
 export default function Home() {
   return (
     <main>
@@ -11,10 +12,8 @@ export default function Home() {
       <AboutSection />
       <ProductsSection />
       <ClientsSection />
-        <WhyChooseUs />
-           <GallerySection />
-
-      {/* Add your other homepage sections below */}
+      <WhyChooseUs />
+      <GallerySection />
     </main>
   );
 }

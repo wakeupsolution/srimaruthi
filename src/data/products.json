@@ -652,7 +652,7 @@
           "id": "industrial-power-tools",
           "title": "Industrial Power Tools",
           "code": "",
-          "image": "/products/industrial-power-tools.png",
+          "image": "/products/industrial-power-tools.webp",
           "description": "Industrial power tools and accessories for professional applications.",
           "specifications": [],
           "codeNote": ""
@@ -668,7 +668,7 @@
           "id": "electrical-tools-equipment",
           "title": "Electrical Tools & Equipment",
           "code": "",
-          "image": "/products/electrical-tools-equipment.png",
+          "image": "/products/electrical-tools-equipment.webp",
           "description": "Electrical tools and equipment for industrial applications.",
           "specifications": [],
           "codeNote": ""
@@ -684,7 +684,7 @@
           "id": "industrial-hand-tools",
           "title": "Industrial Hand Tools",
           "code": "",
-          "image": "/products/industrial-hand-tools.png",
+          "image": "/products/industrial-hand-tools.webp",
           "description": "Professional hand tools for industrial maintenance and workshop applications.",
           "specifications": [],
           "codeNote": ""
@@ -701,7 +701,7 @@
           "id": "industrial-grinding-wheels",
           "title": "Industrial Grinding Wheels",
           "code": "",
-          "image": "/products/industrial-grinding-wheels.png",
+          "image": "/products/industrial-grinding-wheels.webp",
           "description": "Abrasive grinding wheels for industrial grinding applications.",
           "specifications": [],
           "codeNote": ""
@@ -717,7 +717,7 @@
           "id": "industrial-cutting-discs",
           "title": "Industrial Cutting Wheels & Discs",
           "code": "",
-          "image": "/products/industrial-cutting-discs.png",
+          "image": "/products/industrial-cutting-discs.webp",
           "description": "Industrial cutting and abrasive discs for workshop applications.",
           "specifications": [],
           "codeNote": ""
@@ -735,7 +735,7 @@
           "id": "industrial-material-roll",
           "title": "Industrial Material Roll",
           "code": "",
-          "image": "/products/industrial-material-roll.png",
+          "image": "/products/industrial-material-roll.webp",
           "description": "Industrial material roll for general workplace applications.",
           "specifications": [],
           "codeNote": ""
@@ -751,7 +751,7 @@
           "id": "nylon-gloves",
           "title": "Nylon Gloves",
           "code": "",
-          "image": "/products/nylon-gloves.png",
+          "image": "/products/nylon-gloves.webp",
           "description": "Lightweight and flexible nylon gloves for industrial handling applications.",
           "specifications": [],
           "codeNote": ""
@@ -767,7 +767,7 @@
           "id": "reflective-jacket",
           "title": "Reflective Safety Jacket",
           "code": "",
-          "image": "/products/reflective-jacket.png",
+          "image": "/products/reflective-jacket.webp",
           "description": "High-visibility reflective jacket designed to improve worker visibility in industrial and construction environments.",
           "specifications": [],
           "codeNote": ""
@@ -783,7 +783,7 @@
           "id": "leg-guard",
           "title": "Leg Guard",
           "code": "",
-          "image": "/products/leg-guard.png",
+          "image": "/products/leg-guard.webp",
           "description": "Protective leg guard designed for workplace and industrial safety applications.",
           "specifications": [],
           "codeNote": ""
@@ -799,7 +799,7 @@
           "id": "leather-chrome-gloves",
           "title": "Leather Chrome Gloves",
           "code": "",
-          "image": "/products/leather-chrome-gloves.png",
+          "image": "/products/leather-chrome-gloves.webp",
           "description": "Leather chrome gloves designed for industrial hand protection and material handling.",
           "specifications": [],
           "codeNote": ""
@@ -808,7 +808,7 @@
           "id": "multi-colour-leather-gloves",
           "title": "Multi Colour Leather Gloves",
           "code": "",
-          "image": "/products/multi-colour-leather-gloves.png",
+          "image": "/products/multi-colour-leather-gloves.webp",
           "description": "Multi-colour leather gloves for industrial handling and workplace protection.",
           "specifications": [],
           "codeNote": ""
@@ -824,7 +824,7 @@
           "id": "half-dipped-rubber-gloves",
           "title": "Half Dipped Rubber Gloves",
           "code": "",
-          "image": "/products/half-dipped-rubber-gloves.png",
+          "image": "/products/half-dipped-rubber-gloves.webp",
           "description": "Half-dipped rubber-coated gloves designed to provide grip and protection for industrial handling applications.",
           "specifications": [],
           "codeNote": ""
