@@ -495,7 +495,7 @@ export default function Header() {
               {/* Get In Touch */}
 
               <Link
-                href="/contact-us"
+                href="/contact"
                 className="group relative flex items-center gap-4 overflow-hidden bg-primary px-6 py-3 text-white transition-all duration-300 hover:shadow-[0_12px_28px_rgba(139,30,45,0.32)]"
               >
                 {/* Gold Overlay */}
@@ -670,7 +670,7 @@ export default function Header() {
             </a>
 
             <Link
-              href="/contact-us"
+              href="/contact-u"
               onClick={() => setMobileMenu(false)}
               className="flex items-center justify-center gap-2 bg-primary text-white py-3.5 px-3 text-xs font-extrabold uppercase tracking-wider"
             >
