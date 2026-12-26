@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-
+import {handleSubmit} from "@/app/lib/handleSubmit"
 export default function EnquiryForm({ keyword, area }) {
   const [form, setForm] = useState({
     name: "",
@@ -22,43 +22,7 @@ export default function EnquiryForm({ keyword, area }) {
     setError("");
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-
-    if (!form.name.trim()) {
-      setError("Please enter your name.");
-      return;
-    }
-
-    if (!/^[6-9]\d{9}$/.test(form.phone)) {
-      setError("Please enter a valid 10-digit Indian mobile number.");
-      return;
-    }
-
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
-      setError("Please enter a valid email address.");
-      return;
-    }
-
-    const subject = `Product Enquiry - ${area}`;
-
-    const body = `
-Name: ${form.name}
-Phone: ${form.phone}
-Email: ${form.email}
-
-Requirement: ${keyword}
-Location: ${area}
-
-Enquiry submitted through Sri Maruthi Traders website.
-    `;
-
-    const mailto = `mailto:srimaruthi.trd@gmail.com?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(body)}`;
-
-    window.location.href = mailto;
-  };
+  
 
   const inputClass =
     "mt-2 h-12 w-full border border-gray-300 bg-white px-4 text-sm text-[#1B1C1E] outline-none transition placeholder:text-gray-400 focus:border-[#8B1E2D] focus:ring-2 focus:ring-[#8B1E2D]/10";

@@ -12,7 +12,7 @@ import {
   CheckCircle2,
   Building2,
 } from "lucide-react";
-
+import  { handleSubmit } from "../lib/handleSubmit"
 /* =========================================
    CONTACT DETAILS
 ========================================= */
@@ -129,7 +129,7 @@ export default function ContactPage() {
     company: "",
     email: "",
     phone: "",
-    subject: "",
+    service: "",
     message: "",
   });
 
@@ -154,44 +154,7 @@ export default function ContactPage() {
      WHATSAPP FORM SUBMISSION
   ========================================= */
 
-  const handleSubmit = (e) => {
-
-    e.preventDefault();
-
-    const whatsappMessage = `
-NEW WEBSITE ENQUIRY
--------------------------
-
-Name: ${formData.name}
-
-Company: ${formData.company}
-
-Email: ${formData.email}
-
-Phone: ${formData.phone}
-
-Subject: ${formData.subject}
-
-Message:
-${formData.message}
-
--------------------------
-Sri Maruthi Traders & Manufacturers
-    `;
-
-    const whatsappURL = `https://wa.me/919791323127?text=${encodeURIComponent(
-      whatsappMessage
-    )}`;
-
-    window.open(
-      whatsappURL,
-      "_blank",
-      "noopener,noreferrer"
-    );
-
-    setSubmitted(true);
-
-  };
+  
 
 
   return (
@@ -515,10 +478,7 @@ Sri Maruthi Traders & Manufacturers
 
             {/* Form */}
 
-            <form
-              onSubmit={handleSubmit}
-              className="space-y-5"
-            >
+           <form  onSubmit={(e) => handleSubmit(e, "/api/send-enquiry")}  className="space-y-6" >
 
 
               {/* Name and Company */}
@@ -630,8 +590,8 @@ Sri Maruthi Traders & Manufacturers
 
                 <input
                   type="text"
-                  name="subject"
-                  value={formData.subject}
+                  name="service"
+                  value={formData.service}
                   onChange={handleChange}
                   placeholder="Product enquiry / Bulk order"
                   className="contact-input"
