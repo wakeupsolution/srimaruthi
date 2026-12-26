@@ -479,7 +479,7 @@ export default function AboutPage() {
           </div>
 
           <Link
-            href="/contact-u"
+            href="/contact"
             className="inline-flex shrink-0 items-center gap-3 rounded-full bg-[#8B1E2D] px-8 py-4 text-sm font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#651321] hover:shadow-xl"
           >
             Contact Us
