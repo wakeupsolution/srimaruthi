@@ -15,7 +15,7 @@ const galleryImages = [
   "/gallery/gallery (3).webp",
   "/gallery/gallery (4).webp",
   "/gallery/gallery (5).webp",
-  "/gallery/gallery (6).webp",
+  // "/gallery/gallery (6).webp",
   "/gallery/gallery (7).webp",
 
 ];
