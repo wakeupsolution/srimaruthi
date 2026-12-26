@@ -192,20 +192,20 @@ export default function AboutPage() {
               </span>
             </h2>
 
-            <p className="mt-6 text-base leading-8 text-gray-600">
-              Sri Maruthi Traders & Manufacturers (S.M.T.) is engaged
-              in industrial safety products and manufacturing,
-              with a focus on knitted gloves and protective
-              workplace essentials.
-            </p>
+   <p className="mt-6 text-base leading-8 text-gray-600">
+  Established in 2014, Sri Maruthi Traders & Manufacturers (S.M.T.)
+  specializes in supplying industrial safety products, packaging
+  materials, hand tools and essential workplace equipment.
+  We are committed to delivering reliable products that support
+  diverse industrial and business requirements.
+</p>
 
-            <p className="mt-4 text-base leading-8 text-gray-600">
-              We aim to support businesses and industries by
-              providing dependable safety products that meet
-              their day-to-day workplace requirements. Our focus
-              is on product quality, customer satisfaction and
-              long-term business relationships.
-            </p>
+<p className="mt-4 text-base leading-8 text-gray-600">
+  With a strong focus on product quality, dependable supply
+  and customer satisfaction, we strive to build lasting
+  relationships with businesses and industries by providing
+  practical solutions they can trust.
+</p>
 
             {/* Highlights */}
             <div className="mt-7 space-y-4">

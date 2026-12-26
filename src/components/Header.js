@@ -364,7 +364,7 @@ export default function Header() {
               {/* Secondary Phone */}
 
               <a
-                href="tel:9159567781"
+                href="tel:9159567785"
                 className="hidden xl:flex items-center gap-3 group"
               >
                 <div className="w-10 h-10 flex items-center justify-center rounded-full bg-[#F8F5F2] border border-gray-200/80 group-hover:bg-primary group-hover:border-primary group-hover:scale-105 transition-all duration-300">
@@ -380,7 +380,7 @@ export default function Header() {
                   </p>
 
                   <p className="text-sm font-extrabold text-gray-900 group-hover:text-primary transition-colors">
-                    +91 91595 67781
+                    +91 91595 67785
                   </p>
                 </div>
               </a>
