@@ -3,13 +3,13 @@ import Link from "next/link";
 import { ArrowUpRight, Images } from "lucide-react";
 
 const galleryImages = [
- "/gallery/gallery (1).jpeg",
-  "/gallery/gallery (2).jpeg",
-  "/gallery/gallery (3).jpeg",
-  "/gallery/gallery (4).jpeg",
-  "/gallery/gallery (5).jpeg",
-  "/gallery/gallery (6).jpeg",
-  "/gallery/gallery (7).jpeg",
+ "/gallery/gallery (1).webp",
+  "/gallery/gallery (2).webp",
+  "/gallery/gallery (3).webp",
+  "/gallery/gallery (4).webp",
+  "/gallery/gallery (5).webp",
+  "/gallery/gallery (6).webp",
+  "/gallery/gallery (7).webp",
  
 ];
 
