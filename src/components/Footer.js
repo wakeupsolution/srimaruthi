@@ -33,8 +33,8 @@ const quickLinks = [
 ];
 
 const socials = [
-  { Icon: FaFacebookF, href: "#", label: "Facebook" },
-  { Icon: FaInstagram, href: "#", label: "Instagram" },
+  { Icon: FaFacebookF, href: "https://www.facebook.com/ganesan.muthiaya.9?rdid=u5aJvV9d9Wwd2QUu&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Ex4NjbEAg%2F#", label: "Facebook" },
+  { Icon: FaInstagram, href: "https://www.instagram.com/sri_maruthi_mfs?gwpx=Mmc1N3dibWd1emhz", label: "Instagram" },
   { Icon: FaLinkedinIn, href: "#", label: "LinkedIn" },
   { Icon: FaYoutube, href: "#", label: "YouTube" },
 ];
