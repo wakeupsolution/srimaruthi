@@ -27,8 +27,6 @@ export async function generateMetadata({ params }) {
 
   const keyword = getKeyword(keywordSlug);
   const area = getArea(areaSlug);
-console.log("keyword",keyword);
-console.log("area",area);
   if (!keyword || !area) {
     return {};
   }
@@ -37,7 +35,6 @@ console.log("area",area);
 
   const description = `${keyword.label} in ${area}. Explore industrial safety gloves, PPE products and workplace protection solutions from Sri Maruthi Traders & Manufacturers. Contact us for product information and enquiries.`;
 const canonicalUrl = `https://srimaruthitrades.com/${keywordSlug}/${areaSlug}`;
-console.log(canonicalUrl);
   return {
     title: pageTitle,
 
