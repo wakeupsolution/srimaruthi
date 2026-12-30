@@ -26,6 +26,14 @@ const borderColors = [
   "#8B1E2D",
   "#D6A62E",
 ];
+export const metadata = {
+  title: "Gallery | Sri Maruthi Traders",
+  description: "Explore our company gallery.",
+  alternates: {
+    canonical: "https://srimaruthitraders.com/gallery",
+  },
+};
+
 
 export default function GalleryPage() {
   const [selectedIndex, setSelectedIndex] = useState(null);

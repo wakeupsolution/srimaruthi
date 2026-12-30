@@ -80,6 +80,15 @@ const dealerBorderColors = [
   "#8B1E2D",
 ];
 
+
+export const metadata = {
+  title: "Our Clients | Sri Maruthi Traders",
+  description: "Explore our clients and business relationships.",
+  alternates: {
+    canonical: "https://srimaruthitraders.com/clients",
+  },
+};
+
 /* =========================================
    MAIN PAGE
 ========================================= */

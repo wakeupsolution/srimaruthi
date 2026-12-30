@@ -117,6 +117,33 @@ const contactCards = [
 const officeMap =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.2531629504997!2d79.8924219!3d13.083135399999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a529124ddbd08dd%3A0x6e396bb43b4337e7!2sSri%20maruthi%20gloves%20house!5e0!3m2!1sen!2sin!4v1797505223368!5m2!1sen!2sin";
 
+export const metadata = {
+  title: "Contact Us | Sri Maruthi Traders & Manufacturers",
+
+  description:
+    "Contact Sri Maruthi Traders & Manufacturers for industrial safety products, safety gloves, protective equipment and business enquiries.",
+
+  alternates: {
+    canonical: "https://srimaruthitrades.com/contact",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  openGraph: {
+    title: "Contact Sri Maruthi Traders & Manufacturers",
+    description:
+      "Get in touch with us for industrial safety products and business enquiries.",
+    url: "https://srimaruthitrades.com/contact",
+    siteName: "Sri Maruthi Traders & Manufacturers",
+    type: "website",
+  },
+};
+
+
+
 
 /* =========================================
    CONTACT PAGE

@@ -36,9 +36,7 @@ console.log("area",area);
   const pageTitle = `${keyword.label} in ${area}`;
 
   const description = `${keyword.label} in ${area}. Explore industrial safety gloves, PPE products and workplace protection solutions from Sri Maruthi Traders & Manufacturers. Contact us for product information and enquiries.`;
-
-  // const canonicalUrl = `https://srimaruthitrades.com/${keywordSlug}/${areaSlug}`;
- const canonicalUrl = `http://localhost:3000/${keywordSlug}/${areaSlug}`;
+const canonicalUrl = `https://srimaruthitrades.com/${keywordSlug}/${areaSlug}`;
 console.log(canonicalUrl);
   return {
     title: pageTitle,
